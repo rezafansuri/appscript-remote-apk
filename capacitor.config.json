@@ -1,0 +1,16 @@
+{
+  "appId": "com.itbrcb.remote",
+  "appName": "Remote App",
+  "webDir": "www",
+  "server": {
+    "allowNavigation": [
+      "script.google.com",
+      "script.googleusercontent.com",
+      "*.google.com",
+      "*.googleusercontent.com"
+    ]
+  },
+  "android": {
+    "allowMixedContent": true
+  }
+}
