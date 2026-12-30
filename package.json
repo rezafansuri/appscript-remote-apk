@@ -1,0 +1,13 @@
+{
+  "name": "doorprize-remote",
+  "version": "1.0.0",
+  "description": "WebView APK for Google Apps Script Remote",
+  "scripts": {
+    "build": "echo 'No build step needed'"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.0.0",
+    "@capacitor/cli": "^6.0.0",
+    "@capacitor/core": "^6.0.0"
+  }
+}
